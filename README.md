@@ -1,7 +1,7 @@
 # Flutter Quickstart for HyperTrack SDK
 
 [![GitHub](https://img.shields.io/github/license/hypertrack/quickstart-flutter?color=orange)](./LICENSE)
-[![hypertrack_plugin](https://img.shields.io/badge/hypertrack_plugin-3.3.0-brightgreen.svg)](https://github.com/hypertrack/sdk-flutter)
+[![hypertrack_plugin](https://img.shields.io/badge/hypertrack_plugin-3.4.0-brightgreen.svg)](https://github.com/hypertrack/sdk-flutter)
 
 [HyperTrack](https://www.hypertrack.com) lets you add live location tracking to your mobile app.
 Live location is made available along with ongoing activity, tracking controls and tracking outage with reasons.
@@ -20,21 +20,28 @@ For information about how to get started with Flutter SDK, please check this [Gu
 
 You need to [set up the development environment for Flutter](https://docs.flutter.dev/get-started/install)
 
-### Clone Quickstart app
+### Clone the quickstart
+
+```sh
+git clone https://github.com/hypertrack/quickstart-flutter.git
+cd quickstart-flutter
+```
 
 ### Install Dependencies
 
-Run `flutter pub get`
+Run `flutter pub get` to install dependencies. Published packages already include the iOS framework.
 
 ### Update the publishable key
 
-Insert your HyperTrack publishable key to `_publishableKey` in [main.dart](lib/main.dart)
+Replace `Paste_your_publishable_key_here` in [AndroidManifest.xml](android/app/src/main/AndroidManifest.xml) and [Info.plist](ios/Runner/Info.plist) with your HyperTrack publishable key.
 
 ### [Set up silent push notifications](https://hypertrack.com/docs/install-sdk-flutter/#set-up-silent-push-notifications)
 
 HyperTrack SDK needs Firebase Cloud Messaging to manage on-device tracking as well as enable using HyperTrack cloud APIs from your server to control the tracking.
 
 ### Run the app
+
+Run `flutter devices` to find the device ID, then run `flutter run -d <device-id>`.
 
 ### Grant permissions
 
