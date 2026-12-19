@@ -1,17 +1,11 @@
 PODS:
   - Flutter (1.0.0)
-  - HyperTrack (5.15.0)
-  - hypertrack_plugin (3.3.0):
+  - hypertrack_plugin (3.4.0):
     - Flutter
-    - HyperTrack (= 5.15.0)
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
   - hypertrack_plugin (from `.symlinks/plugins/hypertrack_plugin/ios`)
-
-SPEC REPOS:
-  trunk:
-    - HyperTrack
 
 EXTERNAL SOURCES:
   Flutter:
@@ -21,9 +15,8 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
-  HyperTrack: 173f61c996dfbcf3721a31c9b221d358d706b04a
-  hypertrack_plugin: 49334bbe233572b20fa58925776e488b47a25040
+  hypertrack_plugin: bd8c41639b22da91995192ffa806b277bc9b15d5
 
-PODFILE CHECKSUM: cdddfa9a860416e122205d962ea41bf3029a8aaa
+PODFILE CHECKSUM: c4a5baf0e4b34f9533ebd33a22ae9f17d1a83a8c
 
 COCOAPODS: 1.17.0

@@ -39,7 +39,7 @@ android {
     defaultConfig {
         applicationId appId
         minSdkVersion flutter.minSdkVersion
-        targetSdkVersion 33
+        targetSdkVersion flutter.targetSdkVersion
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName
     }
@@ -55,4 +55,7 @@ android {
 
 flutter {
     source '../..'
+}
+
+dependencies {
 }
